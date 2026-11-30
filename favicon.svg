@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Single-colour mark on a transparent background: planet, orbit, satellite.
+       The gap around the satellite is cut with a mask, so the background stays transparent. -->
+  <defs>
+    <mask id="sat-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+      <rect width="32" height="32" fill="#fff"/>
+      <circle cx="24.84" cy="7.16" r="6.3" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="#ff5f1f">
+    <circle cx="16" cy="16" r="6.5"/>
+    <circle cx="16" cy="16" r="12.5" fill="none" stroke="#ff5f1f" stroke-width="3" mask="url(#sat-gap)"/>
+    <circle cx="24.84" cy="7.16" r="4.3"/>
+  </g>
+</svg>
